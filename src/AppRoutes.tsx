@@ -11,6 +11,7 @@ import CreateTheather from "./features/theathers/components/CreateTheather";
 import EditTheater from "./features/theathers/components/EditTheater";
 import CreateMovie from "./features/movie/components/CreateMovie";
 import EditMovie from "./features/movie/components/EditMovie";
+import RouteNotFound from "./componentes/RouteNotFound";
 
 
 export default function AppRoutes() {
@@ -19,19 +20,20 @@ export default function AppRoutes() {
             <Route path="/" element={<LandingPage />} />
             <Route path="/genres" element={<GenresIndex />} />
             <Route path="/genres/create" element={<CreateGenre />} />
-            <Route path="/genres/edit" element={<EditGenre />} />
+            <Route path="/genres/edit/:id" element={<EditGenre />} />
 
             <Route path="/actors" element={<ActorsIdex />} />
             <Route path="/actors/create" element={<CreateActor />} />
-            <Route path="/actors/edit" element={<EditActor />} />
+            <Route path="/actors/edit/:id" element={<EditActor />} />
 
             <Route path="/theathers" element={<TheathersIndex />} />
             <Route path="/theathers/create" element={<CreateTheather />} />
-            <Route path="/theathers/edit" element={<EditTheater />} />
+            <Route path="/theathers/edit/:id" element={<EditTheater />} />
 
             <Route path="/movies/create" element={<CreateMovie />} />
-            <Route path="/movies/edit" element={<EditMovie />} />
-            
+            <Route path="/movies/edit/:id" element={<EditMovie />} />
+
+            <Route path="*" element={<RouteNotFound />} />
         </Routes>
     )
 }

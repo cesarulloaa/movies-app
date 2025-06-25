@@ -2,6 +2,6 @@
 
 export default function CreateTheather() {
   return (
-    <div>CreateTheather</div>
+   <h3>Create Theater</h3>
   )
 }
