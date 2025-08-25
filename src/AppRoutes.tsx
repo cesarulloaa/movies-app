@@ -12,6 +12,7 @@ import EditTheater from "./features/theathers/components/EditTheater";
 import CreateMovie from "./features/movie/components/CreateMovie";
 import EditMovie from "./features/movie/components/EditMovie";
 import RouteNotFound from "./componentes/RouteNotFound";
+import FilterMovie from "./features/movie/components/FilterMovie";
 
 
 export default function AppRoutes() {
@@ -34,6 +35,8 @@ export default function AppRoutes() {
             <Route path="/movies/edit/:id" element={<EditMovie />} />
 
             <Route path="*" element={<RouteNotFound />} />
+
+            <Route path="/movies/filter" element={<FilterMovie />} /> 
         </Routes>
     )
 }

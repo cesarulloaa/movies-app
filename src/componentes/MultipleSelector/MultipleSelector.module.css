@@ -1,0 +1,36 @@
+.div {
+    display: flex;
+}
+
+.div ul {
+    height: 200px;
+    width: 170px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    list-style-type: none;
+    padding: 0;
+    border-radius: 3px;
+}
+
+.div ul li {
+    padding: 2px 10px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.div ul li:hover {
+    background-color: #08c;
+}
+
+.btns {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+     padding: 5px;
+
+}
+
+.btns button {
+    margin: 5px;
+}
